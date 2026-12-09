@@ -1,0 +1,767 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2025-01-15",
+  "meta": {
+    "description": "Product catalog for Any-Shop affiliate website. Admin panel will manage this data in future.",
+    "adminNotes": "Each product has affiliateLink, brand, category, images array, psychology triggers (urgency, scarcity, socialProof)"
+  },
+  "brands": [
+    {
+      "id": "flipkart",
+      "name": "Flipkart",
+      "logo": "flipkart.png",
+      "color": "#2874F0",
+      "categories": ["Electronics", "Fashion", "Home", "Appliances", "Beauty"],
+      "affiliateBase": "https://dl.flipkart.com/dl/"
+    },
+    {
+      "id": "amazon",
+      "name": "Amazon",
+      "logo": "amazon.png",
+      "color": "#FF9900",
+      "categories": ["Electronics", "Fashion", "Home", "Books", "Beauty"],
+      "affiliateBase": "https://www.amazon.in/dp/"
+    },
+    {
+      "id": "myntra",
+      "name": "Myntra",
+      "logo": "myntra.png",
+      "color": "#E91E63",
+      "categories": ["Fashion", "Footwear", "Accessories", "Beauty", "Home"],
+      "affiliateBase": "https://www.myntra.com/"
+    },
+    {
+      "id": "shopsy",
+      "name": "Shopsy",
+      "logo": "shopsy.png",
+      "color": "#FF6B35",
+      "categories": ["Fashion", "Home", "Electronics", "Beauty"],
+      "affiliateBase": "https://www.shopsy.in/"
+    },
+    {
+      "id": "meesho",
+      "name": "Meesho",
+      "logo": "meesho.png",
+      "color": "#FF3366",
+      "categories": ["Fashion", "Home", "Electronics", "Beauty", "Kitchen"],
+      "affiliateBase": "https://www.meesho.com/"
+    },
+    {
+      "id": "ajio",
+      "name": "AJIO",
+      "logo": "ajio.png",
+      "color": "#000000",
+      "categories": ["Fashion", "Footwear", "Accessories", "Beauty"],
+      "affiliateBase": "https://www.ajio.com/"
+    },
+    {
+      "id": "jiomart",
+      "name": "JioMart",
+      "logo": "jiomart.png",
+      "color": "#0066CC",
+      "categories": ["Grocery", "Home", "Electronics", "Fashion", "Beauty"],
+      "affiliateBase": "https://www.jiomart.com/"
+    },
+    {
+      "id": "hp",
+      "name": "HP",
+      "logo": "hp.png",
+      "color": "#0096D6",
+      "categories": ["Laptops", "Printers", "Monitors", "Accessories"],
+      "affiliateBase": "https://www.hp.com/in-en/"
+    },
+    {
+      "id": "dell",
+      "name": "Dell",
+      "logo": "dell.png",
+      "color": "#007DB8",
+      "categories": ["Laptops", "Monitors", "Accessories", "Servers"],
+      "affiliateBase": "https://www.dell.com/"
+    },
+    {
+      "id": "tanishq",
+      "name": "Tanishq",
+      "logo": "tanishq.png",
+      "color": "#C9A962",
+      "categories": ["Jewellery", "Gold", "Diamond", "Gifts"],
+      "affiliateBase": "https://www.tanishq.co.in/"
+    },
+    {
+      "id": "nykaa",
+      "name": "Nykaa",
+      "logo": "nykaa.png",
+      "color": "#FF3366",
+      "categories": ["Beauty", "Skincare", "Haircare", "Fragrance", "Wellness"],
+      "affiliateBase": "https://www.nykaa.com/"
+    }
+  ],
+  "categories": [
+    { "id": "electronics", "name": "Electronics", "icon": "📱", "brands": ["flipkart", "amazon", "shopsy", "meesho", "jiomart", "hp", "dell"] },
+    { "id": "fashion", "name": "Fashion", "icon": "👗", "brands": ["flipkart", "amazon", "myntra", "shopsy", "meesho", "ajio", "jiomart"] },
+    { "id": "beauty", "name": "Beauty & Personal Care", "icon": "💄", "brands": ["flipkart", "amazon", "myntra", "shopsy", "meesho", "ajio", "jiomart", "nykaa"] },
+    { "id": "home", "name": "Home & Kitchen", "icon": "🏠", "brands": ["flipkart", "amazon", "myntra", "shopsy", "meesho", "jiomart"] },
+    { "id": "appliances", "name": "Appliances", "icon": "🧊", "brands": ["flipkart", "amazon", "jiomart"] },
+    { "id": "jewellery", "name": "Jewellery", "icon": "💍", "brands": ["tanishq"] },
+    { "id": "grocery", "name": "Grocery", "icon": "🛒", "brands": ["jiomart"] },
+    { "id": "footwear", "name": "Footwear", "icon": "👟", "brands": ["myntra", "ajio", "flipkart", "amazon"] }
+  ],
+  "products": [
+    {
+      "id": "prod_001",
+      "title": "iPhone 15 Pro Max 256GB Natural Titanium",
+      "brand": "flipkart",
+      "category": "electronics",
+      "subcategory": "Smartphones",
+      "price": 144900,
+      "originalPrice": 159900,
+      "discount": 9,
+      "currency": "INR",
+      "images": [
+        "https://rukminim2.flixcart.com/image/832/832/xif0q/mobile/7/s/6/-original-imagz8yhhgzfyhzg.jpeg",
+        "https://rukminim2.flixcart.com/image/832/832/xif0q/mobile/7/s/6/-original-imagz8yhhgzfyhzg.jpeg"
+      ],
+      "affiliateLink": "https://dl.flipkart.com/dl/iphone-15-pro-max",
+      "description": "Experience the power of A17 Pro chip with 6.7\" Super Retina XDR display. Pro camera system with 48MP main camera.",
+      "features": ["A17 Pro Chip", "6.7\" Super Retina XDR", "48MP Main Camera", "5G Ready", "Titanium Design"],
+      "specs": {
+        "Display": "6.7-inch Super Retina XDR",
+        "Processor": "A17 Pro",
+        "Storage": "256GB",
+        "Camera": "48MP + 12MP + 12MP",
+        "Battery": "Up to 29 hours video playback",
+        "OS": "iOS 17"
+      },
+      "rating": 4.8,
+      "reviewCount": 12450,
+      "inStock": true,
+      "stockCount": 47,
+      "tags": ["Bestseller", "Premium", "5G"],
+      "psychology": {
+        "urgency": "Only 47 units left at this price!",
+        "scarcity": "Limited stock - High demand",
+        "socialProof": "12,450+ customers rated 4.8★",
+        "authority": "Apple Authorized Reseller",
+        "reciprocity": "Free 1-year AppleCare+ worth ₹29,900",
+        "commitment": "30-day easy returns"
+      },
+      "trustBadges": ["Authentic Product", "7 Day Replacement", "Secure Payment", "Free Delivery"],
+      "cashback": "5% Cashback on Flipkart Axis Bank Card",
+      "emi": "Starts at ₹4,830/month",
+      "delivery": "Delivery by Tomorrow",
+      "createdAt": "2025-01-10",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_002",
+      "title": "Samsung Galaxy S24 Ultra 512GB Titanium Gray",
+      "brand": "amazon",
+      "category": "electronics",
+      "subcategory": "Smartphones",
+      "price": 129999,
+      "originalPrice": 139999,
+      "discount": 7,
+      "currency": "INR",
+      "images": [
+        "https://m.media-amazon.com/images/I/71J4567890._SL1500_.jpg",
+        "https://m.media-amazon.com/images/I/71J4567891._SL1500_.jpg"
+      ],
+      "affiliateLink": "https://www.amazon.in/dp/B0CRN5X123",
+      "description": "Galaxy AI built-in. 200MP camera with 100x Space Zoom. 6.8\" Dynamic AMOLED 2X display.",
+      "features": ["Galaxy AI", "200MP Camera", "100x Space Zoom", "S Pen Included", "7 Years OS Updates"],
+      "specs": {
+        "Display": "6.8-inch Dynamic AMOLED 2X",
+        "Processor": "Snapdragon 8 Gen 3",
+        "Storage": "512GB",
+        "Camera": "200MP + 50MP + 12MP + 10MP",
+        "Battery": "5000 mAh",
+        "OS": "Android 14 (One UI 6.1)"
+      },
+      "rating": 4.7,
+      "reviewCount": 8920,
+      "inStock": true,
+      "stockCount": 32,
+      "tags": ["AI Phone", "Best Camera", "S Pen"],
+      "psychology": {
+        "urgency": "Deal ends in 4 hours!",
+        "scarcity": "Only 32 units remaining",
+        "socialProof": "8,920+ verified purchases",
+        "authority": "Samsung Official Store",
+        "reciprocity": "Free Galaxy Buds FE worth ₹8,999",
+        "commitment": "7 years security updates"
+      },
+      "trustBadges": ["Genuine Product", "10 Day Replacement", "No Cost EMI", "Fast Delivery"],
+      "cashback": "10% Instant Discount on ICICI Bank Cards",
+      "emi": "Starts at ₹4,333/month",
+      "delivery": "Delivery by Jan 18",
+      "createdAt": "2025-01-12",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_003",
+      "title": "MacBook Air M3 13.6\" 16GB/512GB Midnight",
+      "brand": "flipkart",
+      "category": "electronics",
+      "subcategory": "Laptops",
+      "price": 114900,
+      "originalPrice": 134900,
+      "discount": 15,
+      "currency": "INR",
+      "images": [
+        "https://rukminim2.flixcart.com/image/832/832/xif0q/computer/8/k/7/-original-imagz8yhhgzfyhzg.jpeg"
+      ],
+      "affiliateLink": "https://dl.flipkart.com/dl/macbook-air-m3",
+      "description": "Supercharged by M3 chip. Up to 18 hours battery life. 13.6\" Liquid Retina display.",
+      "features": ["M3 Chip", "18hr Battery", "13.6\" Liquid Retina", "Fanless Design", "16GB Unified Memory"],
+      "specs": {
+        "Display": "13.6-inch Liquid Retina",
+        "Processor": "Apple M3 (8-core CPU, 10-core GPU)",
+        "Memory": "16GB Unified Memory",
+        "Storage": "512GB SSD",
+        "Battery": "Up to 18 hours",
+        "Weight": "1.24 kg"
+      },
+      "rating": 4.9,
+      "reviewCount": 5670,
+      "inStock": true,
+      "stockCount": 18,
+      "tags": ["Bestseller", "Student Favorite", "Lightweight"],
+      "psychology": {
+        "urgency": "Flash Sale - Ends Tonight!",
+        "scarcity": "Only 18 left in stock",
+        "socialProof": "5,670+ reviews, 4.9★ rating",
+        "authority": "Apple Authorized Reseller",
+        "reciprocity": "Free Microsoft Office 365 1-year subscription",
+        "commitment": "1-year warranty + 90-day tech support"
+      },
+      "trustBadges": ["Authentic Apple Product", "7 Day Replacement", "No Cost EMI", "Free Delivery"],
+      "cashback": "₹5,000 off on HDFC Bank Cards",
+      "emi": "Starts at ₹3,830/month",
+      "delivery": "Delivery by Tomorrow",
+      "createdAt": "2025-01-08",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_004",
+      "title": "HP Pavilion 14 12th Gen Intel Core i5 16GB/512GB",
+      "brand": "hp",
+      "category": "electronics",
+      "subcategory": "Laptops",
+      "price": 58990,
+      "originalPrice": 72990,
+      "discount": 19,
+      "currency": "INR",
+      "images": [
+        "https://ssl-product-images.www8-hp.com/digmedialib/prodimg/lowres/c08512345.png"
+      ],
+      "affiliateLink": "https://www.hp.com/in-en/shop/laptops/pavilion-14",
+      "description": "Thin & light laptop with 14\" FHD display. 12th Gen Intel Core i5. 16GB RAM, 512GB SSD.",
+      "features": ["12th Gen Intel i5", "16GB DDR4 RAM", "512GB SSD", "14\" FHD IPS", "B&O Audio"],
+      "specs": {
+        "Display": "14-inch FHD IPS (1920 x 1080)",
+        "Processor": "Intel Core i5-1235U (10 cores, 12 threads)",
+        "Memory": "16GB DDR4-3200 MHz",
+        "Storage": "512GB PCIe NVMe SSD",
+        "Graphics": "Intel Iris Xe Graphics",
+        "Battery": "43 Wh, up to 8 hours"
+      },
+      "rating": 4.5,
+      "reviewCount": 3420,
+      "inStock": true,
+      "stockCount": 56,
+      "tags": ["Value for Money", "Office Ready", "Lightweight"],
+      "psychology": {
+        "urgency": "Limited period offer - Save ₹14,000",
+        "scarcity": "56 units sold this week",
+        "socialProof": "3,420+ buyers trust HP Pavilion",
+        "authority": "HP Official Store",
+        "reciprocity": "Free HP 320M Mouse + Laptop Bag",
+        "commitment": "1-year onsite warranty"
+      },
+      "trustBadges": ["Genuine HP Product", "Free Shipping", "Easy Returns", "COA Available"],
+      "cashback": "5% Cashback on SBI Credit Card",
+      "emi": "Starts at ₹1,966/month",
+      "delivery": "Delivery in 2-3 days",
+      "createdAt": "2025-01-05",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_005",
+      "title": "Dell XPS 13 Plus 9320 Intel Evo i7 16GB/1TB",
+      "brand": "dell",
+      "category": "electronics",
+      "subcategory": "Laptops",
+      "price": 149990,
+      "originalPrice": 179990,
+      "discount": 17,
+      "currency": "INR",
+      "images": [
+        "https://i.dell.com/is/image/DellContent/content/dam/ss2/product-images/dell-client-products/notebooks/xps-notebooks/13-plus-9320/media-gallery/1.png"
+      ],
+      "affiliateLink": "https://www.dell.com/en-in/shop/laptops/xps-13-plus/spd/xps-13-9320-laptop",
+      "description": "Premium ultrabook with 13.4\" 3.5K OLED touch display. 12th Gen Intel Core i7. Intel Evo certified.",
+      "features": ["12th Gen Intel i7", "3.5K OLED Touch", "16GB LPDDR5", "1TB SSD", "Intel Evo Platform"],
+      "specs": {
+        "Display": "13.4-inch 3.5K (3456 x 2160) OLED Touch",
+        "Processor": "Intel Core i7-1260P (12 cores, 16 threads)",
+        "Memory": "16GB LPDDR5-5200 MHz",
+        "Storage": "1TB PCIe NVMe SSD",
+        "Graphics": "Intel Iris Xe Graphics",
+        "Weight": "1.23 kg"
+      },
+      "rating": 4.6,
+      "reviewCount": 1890,
+      "inStock": true,
+      "stockCount": 12,
+      "tags": ["Premium", "OLED Display", "Intel Evo"],
+      "psychology": {
+        "urgency": "Exclusive Dell Direct Price",
+        "scarcity": "Only 12 units at this price",
+        "socialProof": "1,890+ professionals choose XPS",
+        "authority": "Dell Official Store",
+        "reciprocity": "Free Dell Premier Wireless Mouse + Sleeve",
+        "commitment": "2-year Premium Support + Accidental Damage"
+      },
+      "trustBadges": ["Genuine Dell Product", "Free Express Delivery", "30-Day Returns", "ProSupport"],
+      "cashback": "10% Instant Discount on Amex Cards",
+      "emi": "Starts at ₹4,999/month",
+      "delivery": "Delivery in 3-5 days",
+      "createdAt": "2025-01-03",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_006",
+      "title": "Nike Air Max 270 Men's Running Shoes",
+      "brand": "myntra",
+      "category": "fashion",
+      "subcategory": "Footwear",
+      "price": 7495,
+      "originalPrice": 12995,
+      "discount": 42,
+      "currency": "INR",
+      "images": [
+        "https://assets.myntassets.com/h_1440,q_90,w_1080/v1/assets/images/12345678/2024/1/15/1234567890.jpg"
+      ],
+      "affiliateLink": "https://www.myntra.com/nike-air-max-270",
+      "description": "Max Air unit for lightweight cushioning. Mesh upper for breathability. Rubber outsole for traction.",
+      "features": ["Max Air Cushioning", "Breathable Mesh", "Durable Rubber Outsole", "Lightweight Design"],
+      "specs": {
+        "Upper": "Mesh & Synthetic",
+        "Midsole": "Max Air Unit",
+        "Outsole": "Rubber",
+        "Closure": "Lace-up",
+        "Weight": "~290g (size 9)"
+      },
+      "rating": 4.4,
+      "reviewCount": 15670,
+      "inStock": true,
+      "stockCount": 234,
+      "tags": ["Trending", "Comfort", "Running"],
+      "psychology": {
+        "urgency": "42% OFF - Today Only!",
+        "scarcity": "Selling fast - 234 bought today",
+        "socialProof": "15,670+ ratings, Most Loved",
+        "authority": "Nike Official Store on Myntra",
+        "reciprocity": "Free Myntra Insider Points worth ₹500",
+        "commitment": "30-day easy returns"
+      },
+      "trustBadges": ["100% Authentic", "Free Shipping", "Easy Returns", "COD Available"],
+      "cashback": "Extra 10% off on Myntra Insider",
+      "emi": "Starts at ₹250/month",
+      "delivery": "Delivery by Jan 17",
+      "createdAt": "2025-01-10",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_007",
+      "title": "Levi's 511 Slim Fit Men's Jeans",
+      "brand": "levis",
+      "category": "fashion",
+      "subcategory": "Bottomwear",
+      "price": 2499,
+      "originalPrice": 3999,
+      "discount": 37,
+      "currency": "INR",
+      "images": [
+        "https://lsco.scene7.com/is/image/lsco/levis/511_slim_fit_jeans"
+      ],
+      "affiliateLink": "https://www.levis.in/511-slim-fit-jeans",
+      "description": "Classic 511 slim fit. Stretch denim for comfort. Timeless 5-pocket styling.",
+      "features": ["Slim Fit", "Stretch Denim", "5-Pocket Styling", "Button Fly", "Levi's Logo Patch"],
+      "specs": {
+        "Fit": "Slim",
+        "Fabric": "98% Cotton, 2% Elastane",
+        "Rise": "Mid",
+        "Leg Opening": "14.5\"",
+        "Care": "Machine Wash"
+      },
+      "rating": 4.6,
+      "reviewCount": 8930,
+      "inStock": true,
+      "stockCount": 456,
+      "tags": ["Classic Fit", "Bestseller", "Everyday Wear"],
+      "psychology": {
+        "urgency": "End of Season Sale - 37% OFF",
+        "scarcity": "Popular size - Restocking soon",
+        "socialProof": "8,930+ men trust Levi's 511",
+        "authority": "Levi's Official India Store",
+        "reciprocity": "Free Levi's Belt with 2+ jeans",
+        "commitment": "Lifetime quality guarantee"
+      },
+      "trustBadges": ["Authentic Levi's", "Free Shipping on ₹999+", "Easy Returns", "COD Available"],
+      "cashback": "5% Cashback on Axis Bank",
+      "emi": "Starts at ₹83/month",
+      "delivery": "Delivery in 3-4 days",
+      "createdAt": "2025-01-01",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_008",
+      "title": "Tanishq 22KT Gold Diamond Pendant Set",
+      "brand": "tanishq",
+      "category": "jewellery",
+      "subcategory": "Gold Jewellery",
+      "price": 89999,
+      "originalPrice": 105000,
+      "discount": 14,
+      "currency": "INR",
+      "images": [
+        "https://assets.tanishq.co.in/images/pendant-set-22kt-diamond.jpg"
+      ],
+      "affiliateLink": "https://www.tanishq.co.in/jewellery/gold/pendant-sets",
+      "description": "Exquisite 22KT gold pendant set with natural diamonds. Comes with matching earrings. BIS hallmarked.",
+      "features": ["22KT Gold", "Natural Diamonds", "BIS Hallmarked", "Matching Earrings", "Lifetime Exchange"],
+      "specs": {
+        "Metal": "22KT Gold (916)",
+        "Gemstone": "Natural Diamonds",
+        "Diamond Weight": "0.25 carats",
+        "Gold Weight": "8.5 grams",
+        "Hallmark": "BIS Certified",
+        "Includes": "Pendant + Chain + Earrings"
+      },
+      "rating": 4.9,
+      "reviewCount": 2340,
+      "inStock": true,
+      "stockCount": 8,
+      "tags": ["Premium", "Gift Ready", "Hallmarked"],
+      "psychology": {
+        "urgency": "Wedding Season Special - Limited Designs",
+        "scarcity": "Only 8 sets in this design",
+        "socialProof": "2,340+ happy brides",
+        "authority": "Tata Group - Tanishq Trust",
+        "reciprocity": "Free Gold Coin (1g) on purchase >₹50,000",
+        "commitment": "Lifetime Exchange & Buyback Guarantee"
+      },
+      "trustBadges": ["BIS Hallmarked", "Tata Trust", "Lifetime Exchange", "Free Insurance"],
+      "cashback": "₹2,000 off on ICICI Bank Cards",
+      "emi": "Starts at ₹2,999/month",
+      "delivery": "Free Secure Delivery",
+      "createdAt": "2025-01-08",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_009",
+      "title": "The Derma Co 10% Niacinamide Face Serum",
+      "brand": "theddermaco",
+      "category": "beauty",
+      "subcategory": "Skincare",
+      "price": 499,
+      "originalPrice": 699,
+      "discount": 29,
+      "currency": "INR",
+      "images": [
+        "https://m.media-amazon.com/images/I/61abcdef123._SL1000_.jpg"
+      ],
+      "affiliateLink": "https://www.theddermaco.com/niacinamide-serum",
+      "description": "10% Niacinamide + Zinc PCA serum for acne marks, pores & oil control. Dermatologically tested.",
+      "features": ["10% Niacinamide", "Zinc PCA", "Reduces Acne Marks", "Minimizes Pores", "Oil Control"],
+      "specs": {
+        "Active": "10% Niacinamide, 1% Zinc PCA",
+        "Skin Type": "Oily, Acne-prone, Combination",
+        "Volume": "30 ml",
+        "Free From": "Parabens, Sulfates, Alcohol",
+        "Testing": "Dermatologically Tested"
+      },
+      "rating": 4.5,
+      "reviewCount": 28900,
+      "inStock": true,
+      "stockCount": 1234,
+      "tags": ["Dermatologist Recommended", "Bestseller", "Visible Results"],
+      "psychology": {
+        "urgency": "29% OFF - Limited Time",
+        "scarcity": "1,234 sold this week",
+        "socialProof": "28,900+ reviews - India's #1 Niacinamide Serum",
+        "authority": "Dermatologist Formulated",
+        "reciprocity": "Free 5ml Sample of Hyaluronic Serum",
+        "commitment": "30-day visible results or refund"
+      },
+      "trustBadges": ["Dermatologist Tested", "No Parabens", "Cruelty Free", "Made in India"],
+      "cashback": "10% Cashback on Prepaid Orders",
+      "emi": "Not applicable",
+      "delivery": "Delivery in 2-3 days",
+      "createdAt": "2025-01-12",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_010",
+      "title": "Foxtale Glow Sunscreen SPF 50 PA++++",
+      "brand": "foxtale",
+      "category": "beauty",
+      "subcategory": "Suncare",
+      "price": 595,
+      "originalPrice": 795,
+      "discount": 25,
+      "currency": "INR",
+      "images": [
+        "https://foxtale.in/cdn/shop/files/glow-sunscreen.jpg"
+      ],
+      "affiliateLink": "https://foxtale.in/products/glow-sunscreen-spf-50",
+      "description": "Broad spectrum SPF 50 PA++++ with Niacinamide & Vitamin E. No white cast. Dewy finish.",
+      "features": ["SPF 50 PA++++", "No White Cast", "Niacinamide + Vitamin E", "Dewy Finish", "Water Resistant"],
+      "specs": {
+        "SPF": "50 PA++++",
+        "Active": "Niacinamide, Vitamin E, Titanium Dioxide",
+        "Finish": "Dewy/Glowy",
+        "Volume": "50g",
+        "Skin Type": "All skin types"
+      },
+      "rating": 4.7,
+      "reviewCount": 18750,
+      "inStock": true,
+      "stockCount": 890,
+      "tags": ["No White Cast", "Bestseller", "Dermatologist Approved"],
+      "psychology": {
+        "urgency": "Summer Essential - 25% OFF",
+        "scarcity": "890 units flying off shelves",
+        "socialProof": "18,750+ 5-star reviews",
+        "authority": "Dermatologist Recommended",
+        "reciprocity": "Free Foxtale Headband",
+        "commitment": "Suitable for sensitive skin"
+      },
+      "trustBadges": ["Dermatologist Tested", "Non-Comedogenic", "Reef Safe", "Cruelty Free"],
+      "cashback": "5% Extra off on Prepaid",
+      "emi": "Not applicable",
+      "delivery": "Delivery by Jan 18",
+      "createdAt": "2025-01-10",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_011",
+      "title": "boAt Airdopes 141 ANC TWS Earbuds",
+      "brand": "amazon",
+      "category": "electronics",
+      "subcategory": "Audio",
+      "price": 1799,
+      "originalPrice": 3999,
+      "discount": 55,
+      "currency": "INR",
+      "images": [
+        "https://m.media-amazon.com/images/I/61boat12345._SL1500_.jpg"
+      ],
+      "affiliateLink": "https://www.amazon.in/dp/B0CBOAT141",
+      "description": "Active Noise Cancellation up to 32dB. 42H playtime. ENx Tech for clear calls. Beast Mode 60ms latency.",
+      "features": ["32dB ANC", "42H Playtime", "ENx Call Tech", "60ms Beast Mode", "IPX5 Water Resistant"],
+      "specs": {
+        "Driver": "10mm Dynamic Drivers",
+        "ANC": "Up to 32dB",
+        "Battery": "42H Total (Case + Buds)",
+        "Charging": "Type-C, 10min = 120min",
+        "Bluetooth": "5.3",
+        "Latency": "60ms (Beast Mode)"
+      },
+      "rating": 4.3,
+      "reviewCount": 45600,
+      "inStock": true,
+      "stockCount": 2100,
+      "tags": ["Bestseller", "ANC", "Gaming Mode"],
+      "psychology": {
+        "urgency": "55% OFF - Deal of the Day!",
+        "scarcity": "2,100+ sold today",
+        "socialProof": "45,600+ ratings - Amazon's Choice",
+        "authority": "boAt Official Store",
+        "reciprocity": "Free boAt Cable Protector",
+        "commitment": "1-year warranty"
+      },
+      "trustBadges": ["Genuine Product", "10 Day Replacement", "No Cost EMI", "Fast Delivery"],
+      "cashback": "10% Instant Discount on BOB Cards",
+      "emi": "Starts at ₹60/month",
+      "delivery": "Delivery by Tomorrow",
+      "createdAt": "2025-01-13",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_012",
+      "title": "Samsung 55\" 4K Ultra HD Smart LED TV UA55DUE70",
+      "brand": "flipkart",
+      "category": "electronics",
+      "subcategory": "Televisions",
+      "price": 42990,
+      "originalPrice": 72990,
+      "discount": 41,
+      "currency": "INR",
+      "images": [
+        "https://rukminim2.flixcart.com/image/832/832/xif0q/television/x/y/z/-original-imagz8yhhgzfyhzg.jpeg"
+      ],
+      "affiliateLink": "https://dl.flipkart.com/dl/samsung-55-4k-tv",
+      "description": "Crystal 4K Processor. PurColor. Motion Xcelerator. Tizen OS. Voice Assistant. 3 HDMI, 1 USB.",
+      "features": ["Crystal 4K Processor", "PurColor", "Motion Xcelerator", "Tizen OS", "Voice Assistant"],
+      "specs": {
+        "Screen Size": "55 inches (139 cm)",
+        "Resolution": "4K Ultra HD (3840 x 2160)",
+        "Processor": "Crystal Processor 4K",
+        "Refresh Rate": "50 Hz",
+        "Smart TV": "Yes, Tizen OS",
+        "Connectivity": "3 HDMI, 1 USB, Wi-Fi, Bluetooth"
+      },
+      "rating": 4.4,
+      "reviewCount": 12800,
+      "inStock": true,
+      "stockCount": 67,
+      "tags": ["4K Smart TV", "Great Value", "Tizen OS"],
+      "psychology": {
+        "urgency": "Republic Day Sale - 41% OFF!",
+        "scarcity": "67 units left at this price",
+        "socialProof": "12,800+ families upgraded",
+        "authority": "Samsung Authorized Seller",
+        "reciprocity": "Free Wall Mount + Installation",
+        "commitment": "1-year comprehensive + 1-year panel warranty"
+      },
+      "trustBadges": ["Authentic Samsung", "Free Installation", "7 Day Replacement", "No Cost EMI"],
+      "cashback": "₹3,000 off on Federal Bank Cards",
+      "emi": "Starts at ₹1,433/month",
+      "delivery": "Delivery + Installation in 3 days",
+      "createdAt": "2025-01-11",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_013",
+      "title": "LG 7 kg 5 Star Inverter Direct Drive Washing Machine",
+      "brand": "flipkart",
+      "category": "appliances",
+      "subcategory": "Washing Machines",
+      "price": 28990,
+      "originalPrice": 38990,
+      "discount": 26,
+      "currency": "INR",
+      "images": [
+        "https://rukminim2.flixcart.com/image/832/832/xif0q/washing-machine/7/k/g/-original-imagz8yhhgzfyhzg.jpeg"
+      ],
+      "affiliateLink": "https://dl.flipkart.com/dl/lg-7kg-washing-machine",
+      "description": "AI Direct Drive. 6 Motion DD. Steam. ThinQ Wi-Fi. Inverter Direct Drive Motor. 10-year motor warranty.",
+      "features": ["AI Direct Drive", "6 Motion DD", "Steam Wash", "ThinQ Wi-Fi", "Inverter Motor"],
+      "specs": {
+        "Capacity": "7 kg",
+        "Energy Rating": "5 Star",
+        "Motor": "Inverter Direct Drive",
+        "Programs": "10 Wash Programs",
+        "Special": "Steam, Baby Care, Allergy Care",
+        "Connectivity": "Wi-Fi (ThinQ App)"
+      },
+      "rating": 4.6,
+      "reviewCount": 8900,
+      "inStock": true,
+      "stockCount": 45,
+      "tags": ["5 Star Energy", "AI Direct Drive", "Steam Wash"],
+      "psychology": {
+        "urgency": "Exchange Offer - Extra ₹3,000 off",
+        "scarcity": "45 units in warehouse",
+        "socialProof": "8,900+ verified buyers",
+        "authority": "LG Official Store",
+        "reciprocity": "Free Installation + Demo",
+        "commitment": "10-year motor warranty"
+      },
+      "trustBadges": ["Genuine LG", "Free Installation", "10 Year Motor Warranty", "No Cost EMI"],
+      "cashback": "5% Cashback on Axis Bank Credit Card",
+      "emi": "Starts at ₹966/month",
+      "delivery": "Delivery + Installation in 2 days",
+      "createdAt": "2025-01-09",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_014",
+      "title": "Mamaearth Onion Hair Oil for Hair Growth",
+      "brand": "amazon",
+      "category": "beauty",
+      "subcategory": "Haircare",
+      "price": 349,
+      "originalPrice": 599,
+      "discount": 42,
+      "currency": "INR",
+      "images": [
+        "https://m.media-amazon.com/images/I/71mamaearth123._SL1500_.jpg"
+      ],
+      "affiliateLink": "https://www.amazon.in/dp/B0MAMAONION",
+      "description": "Onion seed oil, Redensyl, Almond oil, Bhringraj. Reduces hair fall, promotes growth. Dermatologically tested.",
+      "features": ["Onion Seed Oil", "Redensyl", "Almond Oil", "Bhringraj", "No Mineral Oil"],
+      "specs": {
+        "Key Ingredients": "Onion Seed Oil, Redensyl, Almond Oil, Bhringraj",
+        "Free From": "Mineral Oil, Parabens, Sulfates, Silicones",
+        "Volume": "150 ml",
+        "Suitable": "All hair types",
+        "Testing": "Dermatologically Tested"
+      },
+      "rating": 4.2,
+      "reviewCount": 67800,
+      "inStock": true,
+      "stockCount": 3400,
+      "tags": ["Hair Growth", "Natural", "Bestseller"],
+      "psychology": {
+        "urgency": "42% OFF - Limited Stock",
+        "scarcity": "3,400+ bought this month",
+        "socialProof": "67,800+ reviews - #1 Hair Oil",
+        "authority": "Dermatologically Tested",
+        "reciprocity": "Free Mamaearth Hair Mask Sachet",
+        "commitment": "Visible results in 4 weeks"
+      },
+      "trustBadges": ["Dermatologically Tested", "No Toxins", "Made Safe Certified", "Cruelty Free"],
+      "cashback": "5% Cashback on Amazon Pay ICICI",
+      "emi": "Not applicable",
+      "delivery": "Delivery by Tomorrow",
+      "createdAt": "2025-01-12",
+      "updatedAt": "2025-01-14"
+    },
+    {
+      "id": "prod_015",
+      "title": "Pigeon by Stovekraft 18L OTG",
+      "brand": "amazon",
+      "category": "appliances",
+      "subcategory": "Kitchen Appliances",
+      "price": 2499,
+      "originalPrice": 4995,
+      "discount": 50,
+      "currency": "INR",
+      "images": [
+        "https://m.media-amazon.com/images/I/71pigeonotg123._SL1500_.jpg"
+      ],
+      "affiliateLink": "https://www.amazon.in/dp/B0PIGEONOTG",
+      "description": "18L capacity. 1380W. 6-stage heating. Rotisserie. Convection. Timer 60min. Temperature 100-250°C.",
+      "features": ["18L Capacity", "1380W Power", "6-Stage Heating", "Rotisserie", "Convection"],
+      "specs": {
+        "Capacity": "18 Liters",
+        "Power": "1380 Watts",
+        "Temperature": "100°C - 250°C",
+        "Timer": "60 minutes",
+        "Accessories": "Rotisserie, Baking Tray, Wire Rack, Crumb Tray",
+        "Warranty": "2 Years"
+      },
+      "rating": 4.1,
+      "reviewCount": 15600,
+      "inStock": true,
+      "stockCount": 234,
+      "tags": ["50% OFF", "Baking Essential", "Rotisserie"],
+      "psychology": {
+        "urgency": "50% OFF - Today's Lightning Deal",
+        "scarcity": "234 units at deal price",
+        "socialProof": "15,600+ home bakers agree",
+        "authority": "Stovekraft Official",
+        "reciprocity": "Free Recipe Book + Silicone Mitts",
+        "commitment": "2-year warranty"
+      },
+      "trustBadges": ["Genuine Product", "Free Delivery", "Easy Returns", "COD Available"],
+      "cashback": "10% up to ₹250 on RuPay Cards",
+      "emi": "Starts at ₹83/month",
+      "delivery": "Delivery in 2-3 days",
+      "createdAt": "2025-01-10",
+      "updatedAt": "2025-01-14"
+    }
+  ]
+}
