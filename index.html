@@ -41,18 +41,18 @@
     .logo-container {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 16px;
     }
 
     .logo-container img {
-      width: 42px;
-      height: 42px;
+      width: 90px;
+      height: 90px;
       object-fit: contain;
-      border-radius: 8px;
+      border-radius: 12px;
     }
 
     .logo-container h1 {
-      font-size: 22px;
+      font-size: 32px;
       font-weight: 700;
       color: #0f172a;
       letter-spacing: -0.5px;
@@ -143,10 +143,17 @@
     }
 
     .brands {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      display: flex;
+      flex-direction: row;
+      overflow-x: auto;
       gap: 20px;
+      padding: 10px 4px 20px;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
     }
+    .brands::-webkit-scrollbar { display: none; }
+    .brands .brand-card { flex: 0 0 220px; }
 
     .brand-card {
       background: #ffffff;
@@ -292,7 +299,10 @@
     .apply-btn:hover { background: #059669; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(16, 185, 129, 0.3); }
 
     @media (max-width: 600px) {
-      .brands { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 15px; }
+      .logo-container img { width: 60px; height: 60px; }
+      .logo-container h1 { font-size: 24px; }
+      .brands { gap: 15px; padding-bottom: 16px; }
+      .brands .brand-card { flex: 0 0 160px; }
       .brand-card { padding: 15px; }
       .brand-card img { width: 100px; height: 55px; }
       .brand-name { font-size: 14px; margin-bottom: 12px; }
