@@ -3,886 +3,407 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Any-Shop - Discover the best deals across 50+ brands. Compare prices, find discounts, and shop smart with AI-powered recommendations.">
-<meta name="theme-color" content="#e94560">
-<title>Any-Shop | Best Deals Across Flipkart, Amazon, Myntra & More</title>
+<title>Any Shop | Premium Brands</title>
 
-<!-- Preconnect for performance -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://rukminim2.flixcart.com">
-<link rel="preconnect" href="https://m.media-amazon.com">
-<link rel="preconnect" href="https://assets.myntassets.com">
+<!-- Premium Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-<!-- Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+<!-- Original Design System -->
+<link rel="stylesheet" href="css/original-design.css">
 
-<!-- Design System -->
-<link rel="stylesheet" href="css/design-system.css">
-
-<!-- Page Styles -->
+<!-- Page Specific Styles -->
 <style>
-/* =====================================================
-   HOME PAGE SPECIFIC STYLES
-===================================================== */
-
 /* Hero Section */
 .hero {
-  position: relative;
-  padding: var(--space-16) 0 var(--space-12);
-  overflow: hidden;
-}
-.hero::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background:
-    radial-gradient(ellipse at 20% 0%, rgba(233, 69, 96, 0.15) 0%, transparent 50%),
-    radial-gradient(ellipse at 80% 100%, rgba(40, 116, 240, 0.1) 0%, transparent 50%);
-  pointer-events: none;
-}
-.hero-content {
-  position: relative;
+  padding: 60px 20px 40px;
   text-align: center;
-  max-width: 800px;
-  margin: 0 auto;
+  background: linear-gradient(180deg, #fdfcf8 0%, #fff 100%);
 }
+
 .hero-badge {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-2);
-  padding: var(--space-2) var(--space-4);
-  background: rgba(233, 69, 96, 0.1);
-  border: 1px solid rgba(233, 69, 96, 0.2);
-  border-radius: var(--radius-full);
-  font-size: var(--text-sm);
-  font-weight: var(--font-semibold);
-  color: var(--color-accent);
-  margin-bottom: var(--space-6);
-  animation: fadeInUp 0.6s ease-out;
+  gap: 8px;
+  padding: 10px 20px;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.2);
+  border-radius: 25px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #10b981;
+  margin-bottom: 24px;
 }
-@keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(20px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-.hero-badge-icon { animation: pulse 2s infinite; }
-@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.5; } }
+
 .hero h1 {
-  font-family: var(--font-display);
-  font-size: clamp(2.5rem, 6vw, 4.5rem);
-  font-weight: var(--font-extrabold);
-  line-height: var(--leading-tight);
-  color: var(--color-primary);
-  margin-bottom: var(--space-6);
-  animation: fadeInUp 0.6s ease-out 0.1s both;
+  font-size: clamp(28px, 5vw, 48px);
+  font-weight: 700;
+  color: #0f172a;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  letter-spacing: -1px;
 }
+
 .hero-highlight {
-  background: linear-gradient(135deg, var(--color-accent) 0%, #c73659 100%);
+  background: linear-gradient(90deg, #10b981, #059669);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
-  background-clip: text;
 }
+
 .hero-subtitle {
-  font-size: clamp(1.1rem, 2.5vw, 1.375rem);
-  color: var(--color-gray-600);
-  line-height: var(--leading-relaxed);
-  margin-bottom: var(--space-8);
+  font-size: 18px;
+  color: #64748b;
   max-width: 600px;
-  margin-left: auto;
-  margin-right: auto;
-  animation: fadeInUp 0.6s ease-out 0.2s both;
+  margin: 0 auto 32px;
+  line-height: 1.6;
 }
-.hero-cta-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-4);
-  justify-content: center;
-  margin-bottom: var(--space-12);
-  animation: fadeInUp 0.6s ease-out 0.3s both;
+
+.hero-search {
+  max-width: 700px;
+  margin: 0 auto;
 }
+
+.hero-search .search-box {
+  height: 60px;
+  font-size: 17px;
+  border-radius: 16px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+}
+
+.hero-search .search-icon {
+  left: 40px;
+  width: 24px;
+  height: 24px;
+}
+
+.hero-search .search-box {
+  padding-left: 60px;
+}
+
 .hero-trust {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-6);
   justify-content: center;
-  align-items: center;
-  color: var(--color-gray-500);
-  font-size: var(--text-sm);
-  animation: fadeInUp 0.6s ease-out 0.4s both;
+  gap: 24px;
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid #f1f5f9;
 }
-.hero-trust-item { display: flex; align-items: center; gap: var(--space-2); }
-.hero-trust-icon { color: var(--color-success); }
 
-/* Search Bar Hero */
-.hero-search {
-  max-width: 720px;
-  margin: 0 auto;
-  animation: fadeInUp 0.6s ease-out 0.25s both;
-}
-.search-box {
+.trust-item {
   display: flex;
-  gap: var(--space-2);
-  background: var(--color-white);
-  border: 2px solid var(--color-gray-200);
-  border-radius: var(--radius-2xl);
-  padding: var(--space-2);
-  box-shadow: var(--shadow-xl);
-  transition: all var(--transition-base);
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 500;
 }
-.search-box:focus-within {
-  border-color: var(--color-accent);
-  box-shadow: var(--shadow-glow), var(--shadow-xl);
+
+.trust-icon { color: #10b981; font-size: 18px; }
+
+/* Section Styles */
+.section {
+  padding: 40px 0;
 }
-.search-input-wrapper { flex: 1; position: relative; }
-.search-icon {
-  position: absolute;
-  left: var(--space-4);
-  top: 50%;
-  transform: translateY(-50%);
-  color: var(--color-gray-400);
-  pointer-events: none;
+
+.section-header {
+  text-align: center;
+  margin-bottom: 32px;
 }
-.search-input {
-  width: 100%;
-  padding: var(--space-4) var(--space-4) var(--space-4) var(--space-12);
-  border: none;
-  background: transparent;
-  font-size: var(--text-lg);
-  color: var(--color-gray-900);
-  outline: none;
+
+.section-tag {
+  display: inline-block;
+  padding: 6px 16px;
+  background: rgba(16, 185, 129, 0.1);
+  color: #10b981;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-radius: 20px;
+  margin-bottom: 12px;
 }
-.search-input::placeholder { color: var(--color-gray-400); }
-.search-btn {
-  padding: var(--space-3) var(--space-8);
-  background: linear-gradient(135deg, var(--color-accent) 0%, #c73659 100%);
-  color: var(--color-white);
-  border: none;
-  border-radius: var(--radius-xl);
-  font-size: var(--text-base);
-  font-weight: var(--font-semibold);
-  cursor: pointer;
-  transition: all var(--transition-fast);
-  white-space: nowrap;
+
+.section-title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 8px;
 }
-.search-btn:hover { transform: translateY(-1px); box-shadow: var(--shadow-glow); }
-.search-btn:active { transform: translateY(0); }
+
+.section-subtitle { color: #64748b; font-size: 16px; }
 
 /* Category Pills */
 .category-pills {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--space-3);
+  gap: 12px;
   justify-content: center;
-  margin-top: var(--space-8);
-  padding: 0 var(--space-4);
+  margin: 24px 0 32px;
 }
+
 .category-pill {
   display: flex;
   align-items: center;
-  gap: var(--space-2);
-  padding: var(--space-2) var(--space-4);
-  background: var(--color-white);
-  border: 1px solid var(--color-gray-200);
-  border-radius: var(--radius-full);
-  font-size: var(--text-sm);
-  font-weight: var(--font-medium);
-  color: var(--color-gray-700);
+  gap: 8px;
+  padding: 10px 20px;
+  background: #fff;
+  border: 1px solid #e2e8f0;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #334155;
   cursor: pointer;
-  transition: all var(--transition-fast);
-  white-space: nowrap;
+  transition: all 0.3s ease;
 }
+
 .category-pill:hover {
-  border-color: var(--color-accent);
-  color: var(--color-accent);
+  border-color: #10b981;
+  color: #10b981;
   transform: translateY(-2px);
-  box-shadow: var(--shadow-md);
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.2);
 }
-.category-pill-icon { font-size: var(--text-base); }
-
-/* Section Styles */
-.section { padding: var(--space-16) 0; }
-.section-header {
-  text-align: center;
-  margin-bottom: var(--space-10);
-}
-.section-tag {
-  display: inline-block;
-  padding: var(--space-1) var(--space-3);
-  background: var(--color-accent-light);
-  color: var(--color-accent);
-  font-size: var(--text-xs);
-  font-weight: var(--font-semibold);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  border-radius: var(--radius-full);
-  margin-bottom: var(--space-3);
-}
-.section-title {
-  font-family: var(--font-display);
-  font-size: clamp(1.75rem, 4vw, 2.5rem);
-  font-weight: var(--font-bold);
-  color: var(--color-primary);
-  margin-bottom: var(--space-3);
-}
-.section-subtitle { color: var(--color-gray-600); font-size: var(--text-lg); max-width: 600px; margin: 0 auto; }
-.section-cta { display: inline-flex; align-items: center; gap: var(--space-2); margin-top: var(--space-4); color: var(--color-accent); font-weight: var(--font-semibold); }
-.section-cta:hover { gap: var(--space-3); }
-
-/* Product Grid */
-.product-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-  gap: var(--space-6);
-}
-
-/* Product Card */
-.product-card {
-  background: var(--color-white);
-  border: 1px solid var(--color-gray-200);
-  border-radius: var(--radius-2xl);
-  overflow: hidden;
-  transition: all var(--transition-base);
-  position: relative;
-}
-.product-card:hover {
-  border-color: var(--color-gray-300);
-  box-shadow: var(--shadow-xl);
-  transform: translateY(-4px);
-}
-.product-card-badge {
-  position: absolute;
-  top: var(--space-3);
-  left: var(--space-3);
-  z-index: 10;
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-1);
-}
-.product-badge {
-  padding: var(--space-1) var(--space-2);
-  font-size: var(--text-xs);
-  font-weight: var(--font-bold);
-  border-radius: var(--radius-full);
-  white-space: nowrap;
-}
-.badge-hot { background: var(--color-danger); color: var(--color-white); }
-.badge-sale { background: var(--color-warning); color: var(--color-white); }
-.badge-new { background: var(--color-info); color: var(--color-white); }
-.badge-bestseller { background: var(--color-success); color: var(--color-white); }
-.badge-exclusive { background: var(--color-accent); color: var(--color-white); }
-
-.product-card-wishlist {
-  position: absolute;
-  top: var(--space-3);
-  right: var(--space-3);
-  z-index: 10;
-  width: 36px;
-  height: 36px;
-  border-radius: var(--radius-full);
-  background: var(--color-white);
-  border: 1px solid var(--color-gray-200);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--color-gray-500);
-  cursor: pointer;
-  transition: all var(--transition-fast);
-  opacity: 0;
-  transform: translateX(10px);
-}
-.product-card:hover .product-card-wishlist { opacity: 1; transform: translateX(0); }
-.product-card-wishlist:hover {
-  background: var(--color-accent-light);
-  border-color: var(--color-accent);
-  color: var(--color-accent);
-}
-.product-card-wishlist.active { color: var(--color-danger); background: rgba(231, 76, 60, 0.1); border-color: var(--color-danger); }
-
-.product-image-wrapper {
-  position: relative;
-  aspect-ratio: 1;
-  overflow: hidden;
-  background: var(--color-gray-100);
-}
-.product-image {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  transition: transform var(--transition-slow);
-}
-.product-card:hover .product-image { transform: scale(1.05); }
-
-.product-card-body { padding: var(--space-4); }
-.product-brand {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--space-1);
-  font-size: var(--text-xs);
-  font-weight: var(--font-semibold);
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: var(--color-gray-500);
-  margin-bottom: var(--space-2);
-}
-.product-brand-icon { width: 16px; height: 16px; border-radius: var(--radius-sm); }
-.product-title {
-  font-size: var(--text-base);
-  font-weight: var(--font-semibold);
-  color: var(--color-primary);
-  line-height: var(--leading-snug);
-  margin-bottom: var(--space-3);
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-}
-.product-rating {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  margin-bottom: var(--space-3);
-}
-.rating-stars { display: flex; gap: 1px; }
-.rating-star { color: var(--color-gray-300); font-size: var(--text-sm); }
-.rating-star.filled { color: #fbbf24; }
-.rating-value { font-size: var(--text-sm); font-weight: var(--font-semibold); color: var(--color-gray-700); }
-.rating-count { font-size: var(--text-xs); color: var(--color-gray-500); }
-
-.product-price-row {
-  display: flex;
-  align-items: baseline;
-  gap: var(--space-2);
-  flex-wrap: wrap;
-  margin-bottom: var(--space-3);
-}
-.price-current { font-size: var(--text-xl); font-weight: var(--font-bold); color: var(--color-primary); }
-.price-original { font-size: var(--text-sm); color: var(--color-gray-400); text-decoration: line-through; }
-.price-discount {
-  font-size: var(--text-xs);
-  font-weight: var(--font-bold);
-  color: var(--color-danger);
-  background: rgba(231, 76, 60, 0.1);
-  padding: var(--space-1) var(--space-2);
-  border-radius: var(--radius-full);
-}
-
-.product-cta {
-  width: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: var(--space-2);
-  padding: var(--space-3);
-  background: linear-gradient(135deg, var(--color-accent) 0%, #c73659 100%);
-  color: var(--color-white);
-  border: none;
-  border-radius: var(--radius-xl);
-  font-size: var(--text-sm);
-  font-weight: var(--font-semibold);
-  cursor: pointer;
-  transition: all var(--transition-fast);
-}
-.product-cta:hover { transform: translateY(-1px); box-shadow: var(--shadow-glow); }
-.product-cta:active { transform: translateY(0); }
-.product-cta:focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
-
-/* Psychology Triggers on Card */
-.product-psychology {
-  padding: 0 var(--space-4) var(--space-3);
-  font-size: var(--text-xs);
-}
-.psych-item {
-  display: flex;
-  align-items: center;
-  gap: var(--space-2);
-  color: var(--color-gray-600);
-  margin-bottom: var(--space-1);
-}
-.psych-item:last-child { margin-bottom: 0; }
-.psych-icon { flex-shrink: 0; color: var(--color-accent); }
-.psych-text { color: var(--color-gray-600); }
-.psych-urgency .psych-icon { color: var(--color-danger); }
-.psych-scarcity .psych-icon { color: var(--color-warning); }
-.psych-social .psych-icon { color: var(--color-success); }
-
-/* Category Grid */
-.category-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-  gap: var(--space-4);
-}
-.category-card {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  padding: var(--space-6) var(--space-4);
-  background: var(--color-white);
-  border: 1px solid var(--color-gray-200);
-  border-radius: var(--radius-2xl);
-  transition: all var(--transition-base);
-  text-decoration: none;
-  color: inherit;
-}
-.category-card:hover {
-  border-color: var(--color-accent);
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-lg);
-}
-.category-icon {
-  width: 64px;
-  height: 64px;
-  border-radius: var(--radius-xl);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: var(--text-3xl);
-  margin-bottom: var(--space-4);
-  background: var(--color-gray-100);
-}
-.category-name { font-size: var(--text-base); font-weight: var(--font-semibold); color: var(--color-primary); margin-bottom: var(--space-1); }
-.category-count { font-size: var(--text-sm); color: var(--color-gray-500); }
-
-/* Brand Strip */
-.brand-strip { padding: var(--space-10) 0; background: var(--color-white); border-top: 1px solid var(--color-gray-200); border-bottom: 1px solid var(--color-gray-200); }
-.brand-strip-title { text-align: center; font-size: var(--text-sm); font-weight: var(--font-semibold); color: var(--color-gray-500); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: var(--space-6); }
-.brand-logos {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  align-items: center;
-  gap: var(--space-8);
-}
-.brand-logo {
-  height: 32px;
-  max-width: 120px;
-  opacity: 0.5;
-  filter: grayscale(100%);
-  transition: all var(--transition-base);
-}
-.brand-logo:hover { opacity: 1; filter: grayscale(0%); transform: scale(1.05); }
 
 /* Deal Timer */
 .deal-timer {
   display: inline-flex;
   align-items: center;
-  gap: var(--space-2);
-  background: var(--color-primary);
-  color: var(--color-white);
-  padding: var(--space-2) var(--space-4);
-  border-radius: var(--radius-xl);
-  font-size: var(--text-sm);
-  font-weight: var(--font-semibold);
+  gap: 12px;
+  background: #0f172a;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 24px;
 }
-.timer-unit { display: flex; align-items: center; gap: var(--space-1); }
+
+.timer-unit { display: flex; align-items: center; gap: 4px; }
 .timer-value {
-  background: var(--color-white);
-  color: var(--color-primary);
-  padding: var(--space-1) var(--space-2);
-  border-radius: var(--radius-md);
-  font-family: var(--font-mono);
-  font-weight: var(--font-bold);
-  min-width: 2.5ch;
+  background: #fff;
+  color: #0f172a;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  min-width: 40px;
   text-align: center;
 }
-.timer-separator { color: rgba(255,255,255,0.5); }
+.timer-separator { color: rgba(255,255,255,0.4); }
 
 /* Newsletter */
 .newsletter {
-  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
-  color: var(--color-white);
-  padding: var(--space-16) 0;
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #fff;
+  padding: 60px 20px;
   text-align: center;
+  margin-top: 40px;
 }
-.newsletter-title { font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 2rem); font-weight: var(--font-bold); margin-bottom: var(--space-3); }
-.newsletter-subtitle { color: rgba(255,255,255,0.7); margin-bottom: var(--space-6); max-width: 500px; margin-left: auto; margin-right: auto; }
-.newsletter-form { display: flex; flex-wrap: wrap; gap: var(--space-3); justify-content: center; max-width: 480px; margin: 0 auto; }
+
+.newsletter h2 { font-size: 28px; font-weight: 700; margin-bottom: 12px; }
+.newsletter p { color: rgba(255,255,255,0.7); margin-bottom: 24px; max-width: 500px; margin-left: auto; margin-right: auto; }
+
+.newsletter-form { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; max-width: 480px; margin: 0 auto; }
+
 .newsletter-input {
-  flex: 1;
-  min-width: 240px;
-  padding: var(--space-3) var(--space-5);
+  flex: 1; min-width: 240px;
+  padding: 14px 20px;
   border: 2px solid rgba(255,255,255,0.2);
   background: rgba(255,255,255,0.1);
-  border-radius: var(--radius-xl);
-  color: var(--color-white);
-  font-size: var(--text-base);
+  border-radius: 10px;
+  color: #fff;
+  font-size: 15px;
+  font-family: 'Poppins', sans-serif;
   outline: none;
 }
 .newsletter-input::placeholder { color: rgba(255,255,255,0.5); }
-.newsletter-input:focus { border-color: var(--color-accent); background: rgba(255,255,255,0.15); }
+.newsletter-input:focus { border-color: #10b981; background: rgba(255,255,255,0.15); }
+
 .newsletter-btn {
-  padding: var(--space-3) var(--space-8);
-  background: var(--color-accent);
-  color: var(--color-white);
+  padding: 14px 32px;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #fff;
   border: none;
-  border-radius: var(--radius-xl);
-  font-size: var(--text-base);
-  font-weight: var(--font-semibold);
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
   cursor: pointer;
-  transition: all var(--transition-fast);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
 }
-.newsletter-btn:hover { background: #d6344f; transform: translateY(-1px); }
+.newsletter-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(16, 185, 129, 0.5); }
 
 /* Footer */
-.footer { background: var(--color-gray-900); color: var(--color-gray-400); padding: var(--space-16) 0 var(--space-8); }
-.footer-grid { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: var(--space-8); margin-bottom: var(--space-12); }
+.footer { background: #0f172a; color: #94a3b8; padding: 60px 20px 30px; }
+.footer-grid { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 40px; max-width: 1350px; margin: 0 auto 40px; }
 .footer-brand { max-width: 300px; }
-.footer-logo { display: inline-flex; align-items: center; gap: var(--space-2); font-family: var(--font-display); font-size: var(--text-2xl); font-weight: var(--font-bold); color: var(--color-white); margin-bottom: var(--space-4); }
-.footer-desc { font-size: var(--text-sm); line-height: var(--leading-relaxed); margin-bottom: var(--space-4); }
-.footer-social { display: flex; gap: var(--space-3); }
-.social-link { width: 36px; height: 36px; border-radius: var(--radius-full); background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; color: var(--color-gray-400); transition: all var(--transition-fast); }
-.social-link:hover { background: var(--color-accent); color: var(--color-white); }
-.footer-heading { font-size: var(--text-sm); font-weight: var(--font-semibold); color: var(--color-white); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: var(--space-4); }
-.footer-links { list-style: none; display: flex; flex-direction: column; gap: var(--space-2); }
-.footer-links a { font-size: var(--text-sm); color: var(--color-gray-400); transition: color var(--transition-fast); }
-.footer-links a:hover { color: var(--color-accent); }
-.footer-bottom { padding-top: var(--space-8); border-top: 1px solid rgba(255,255,255,0.1); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-4); font-size: var(--text-sm); }
+.footer-logo { display: inline-flex; align-items: center; gap: 10px; font-size: 24px; font-weight: 700; color: #fff; margin-bottom: 16px; text-decoration: none; }
+.footer-logo img { width: 36px; height: 36px; border-radius: 8px; }
+.footer-desc { font-size: 14px; line-height: 1.6; margin-bottom: 20px; }
+.footer-social { display: flex; gap: 12px; }
+.social-link { width: 40px; height: 40px; border-radius: 50%; background: rgba(255,255,255,0.1); display: flex; align-items: center; justify-content: center; color: #94a3b8; transition: all 0.3s ease; text-decoration: none; }
+.social-link:hover { background: #10b981; color: #fff; transform: translateY(-2px); }
+.footer-heading { font-size: 14px; font-weight: 600; color: #fff; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 20px; }
+.footer-links { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.footer-links a { font-size: 14px; color: #94a3b8; transition: all 0.3s ease; text-decoration: none; }
+.footer-links a:hover { color: #10b981; transform: translateX(4px); }
+.footer-bottom { padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 13px; max-width: 1350px; margin: 0 auto; }
 
-/* Skeleton Loading */
-.skeleton-card {
-  background: var(--color-white);
-  border: 1px solid var(--color-gray-200);
-  border-radius: var(--radius-2xl);
-  overflow: hidden;
-}
-.skeleton-image { aspect-ratio: 1; background: linear-gradient(90deg, var(--color-gray-200) 25%, var(--color-gray-100) 50%, var(--color-gray-200) 75%); background-size: 200% 100%; animation: shimmer 1.5s infinite; }
-.skeleton-body { padding: var(--space-4); }
-.skeleton-line { height: 16px; background: linear-gradient(90deg, var(--color-gray-200) 25%, var(--color-gray-100) 50%, var(--color-gray-200) 75%); background-size: 200% 100%; animation: shimmer 1.5s infinite; border-radius: var(--radius-md); margin-bottom: var(--space-3); }
-.skeleton-line.short { width: 60%; }
-.skeleton-line.medium { width: 80%; }
-.skeleton-btn { height: 44px; background: linear-gradient(90deg, var(--color-gray-200) 25%, var(--color-gray-100) 50%, var(--color-gray-200) 75%); background-size: 200% 100%; animation: shimmer 1.5s infinite; border-radius: var(--radius-xl); margin-top: var(--space-3); }
-
-/* Responsive */
-@media (max-width: 768px) {
-  .hero { padding: var(--space-10) 0 var(--space-8); }
-  .section { padding: var(--space-12) 0; }
-  .product-grid { grid-template-columns: 1fr; }
-  .category-grid { grid-template-columns: repeat(2, 1fr); }
-  .footer-grid { grid-template-columns: repeat(2, 1fr); }
-  .brand-logos { gap: var(--space-6); }
-  .brand-logo { height: 24px; }
-}
-
-@media (max-width: 480px) {
-  .search-btn span { display: none; }
-  .search-btn { padding: var(--space-3); }
-  .category-pill span { display: none; }
-  .category-pill { padding: var(--space-2); }
-  .deal-timer span:not(.timer-value) { display: none; }
-}
-
-/* Reduced Motion */
-@media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after {
-    animation-duration: 0.01ms !important;
-    animation-iteration-count: 1 !important;
-    transition-duration: 0.01ms !important;
-  }
-}
+/* Mobile */
+@media (max-width: 900px) { .footer-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 600px) { .footer-grid { grid-template-columns: 1fr; } .footer-brand { max-width: 100%; } .hero-trust { gap: 16px; } }
 </style>
 </head>
 <body>
 
-<!-- Skip Link -->
-<a href="#main" class="sr-only" style="position:absolute;top:-100%;left:0;padding:1rem;background:var(--color-accent);color:white;z-index:10000;">Skip to main content</a>
+<!-- Magic RGB Canvas Overlay -->
+<canvas id="magicCanvas"></canvas>
 
 <!-- Header -->
-<header class="header" role="banner">
-  <div class="container">
-    <div class="header-inner flex items-center justify-between">
-      <!-- Logo -->
-      <a href="index.html" class="header-logo flex items-center gap-2" aria-label="Any-Shop Home">
-        <img src="logo.png" alt="" width="36" height="36" style="border-radius:var(--radius-lg);">
-        <span style="font-family:var(--font-display);font-size:var(--text-xl);font-weight:var(--font-bold);color:var(--color-primary);">Any-Shop</span>
-      </a>
-
-      <!-- Desktop Navigation -->
-      <nav class="header-nav hidden md:flex items-center gap-6" aria-label="Main navigation">
-        <a href="index.html" class="nav-link" style="font-weight:var(--font-semibold);color:var(--color-primary);">Home</a>
-        <a href="brand.html?category=electronics" class="nav-link">Electronics</a>
-        <a href="brand.html?category=fashion" class="nav-link">Fashion</a>
-        <a href="brand.html?category=beauty" class="nav-link">Beauty</a>
-        <a href="brand.html?category=home" class="nav-link">Home & Kitchen</a>
-        <a href="brand.html?category=appliances" class="nav-link">Appliances</a>
-        <a href="brand.html?category=jewellery" class="nav-link">Jewellery</a>
-      </nav>
-
-      <!-- Header Actions -->
-      <div class="header-actions flex items-center gap-3">
-        <!-- Search Trigger (Mobile) -->
-        <button class="btn btn-ghost btn-icon md:hidden" aria-label="Search" onclick="document.getElementById('heroSearchInput').focus()">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16" y2="16"></line></svg>
-        </button>
-
-        <!-- Wishlist -->
-        <a href="wishlist.html" class="btn btn-ghost btn-icon relative" aria-label="Wishlist" title="Wishlist">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-          <span class="absolute -top-1 -right-1 w-5 h-5 bg-accent text-white text-xs font-bold rounded-full flex items-center justify-center" data-wishlist-badge style="display:none;">0</span>
-        </a>
-
-        <!-- Cart -->
-        <a href="cart.html" class="btn btn-ghost btn-icon relative" aria-label="Shopping cart" title="Cart">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
-          <span class="absolute -top-1 -right-1 w-5 h-5 bg-accent text-white text-xs font-bold rounded-full flex items-center justify-center" data-cart-badge style="display:none;">0</span>
-        </a>
-
-        <!-- AI Assistant Trigger -->
-        <button class="btn btn-primary btn-icon md:hidden" id="headerAiTrigger" aria-label="Open AI Assistant">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"></rect><path d="M8 21h8M12 17v4"></path></svg>
-        </button>
-      </div>
-    </div>
+<header class="header">
+  <div class="logo-container">
+    <img src="logo.png" alt="Any Shop">
+    <h1>Any Shop</h1>
   </div>
+  <button class="filter-btn" id="openFilterBtn">
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z" /></svg>
+    <span>Filters</span>
+  </button>
 </header>
 
-<!-- Mobile Search Bar (expands on focus) -->
-<div class="mobile-search md:hidden container" style="padding:0 var(--space-4) var(--space-4);">
-  <div class="search-box" style="border-radius:var(--radius-xl);">
-    <div class="search-input-wrapper">
-      <svg class="search-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16" y2="16"></line></svg>
-      <input type="search" class="search-input" id="mobileSearchInput" placeholder="Search products, brands, categories..." aria-label="Search products">
-    </div>
+<!-- Hero Section -->
+<section class="hero">
+  <div class="hero-badge">
+    <span>🔥</span>
+    <span>Republic Day Sale Live - Up to 80% OFF + Extra Bank Discounts</span>
   </div>
-</div>
+  <h1>Discover the Best Deals Across <span class="hero-highlight">50+ Brands</span></h1>
+  <p class="hero-subtitle">Compare prices, find hidden discounts, and shop smarter with AI-powered recommendations. One search across Flipkart, Amazon, Myntra, Shopsy, Meesho & more.</p>
+  
+  <div class="hero-search">
+    <form class="search-container" id="heroSearchForm" action="brand.html" method="get">
+      <svg class="search-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" /></svg>
+      <input type="search" class="search-box" name="q" placeholder="What are you looking for? (e.g., iPhone 15, Nike shoes, laptop under 50k)" autocomplete="off" required>
+    </form>
+  </div>
 
-<main id="main" role="main">
-
-<!-- =====================================================
-     HERO SECTION
-===================================================== -->
-<section class="hero" aria-labelledby="hero-title">
-  <div class="container">
-    <div class="hero-content">
-      <div class="hero-badge">
-        <span class="hero-badge-icon">🔥</span>
-        <span>Republic Day Sale Live - Up to 80% OFF + Extra Bank Discounts</span>
-      </div>
-
-      <h1 id="hero-title">
-        Discover the Best Deals Across <span class="hero-highlight">50+ Brands</span>
-      </h1>
-
-      <p class="hero-subtitle">
-        Compare prices, find hidden discounts, and shop smarter with AI-powered recommendations.
-        One search across Flipkart, Amazon, Myntra, Shopsy, Meesho & more.
-      </p>
-
-      <!-- Hero Search -->
-      <div class="hero-search">
-        <form class="search-box" id="heroSearchForm" role="search" action="brand.html" method="get">
-          <div class="search-input-wrapper">
-            <svg class="search-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16" y2="16"></line></svg>
-            <input
-              type="search"
-              class="search-input"
-              id="heroSearchInput"
-              name="q"
-              placeholder="What are you looking for? (e.g., iPhone 15, Nike shoes, laptop under 50k)"
-              aria-label="Search products"
-              autocomplete="off"
-              required
-            >
-          </div>
-          <button type="submit" class="search-btn">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="22" y1="2" x2="11" y2="13"></line><polygon points="22 2 15 22 11 13 2 9 22 2"></polygon></svg>
-            <span>Search Deals</span>
-          </button>
-        </form>
-      </div>
-
-      <!-- Trust Indicators -->
-      <div class="hero-trust" role="list" aria-label="Trust indicators">
-        <div class="hero-trust-item" role="listitem">
-          <svg class="hero-trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
-          <span>100% Authentic Products</span>
-        </div>
-        <div class="hero-trust-item" role="listitem">
-          <svg class="hero-trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12V7H5v5"></path><path d="M14 7v5"></path><path d="M14 12h8"></path><path d="M14 17h8"></path><path d="M10 7v5"></path><path d="M10 12h8"></path><path d="M10 17h8"></path><path d="M6 7v5"></path><path d="M6 12h8"></path><path d="M6 17h8"></path></svg>
-          <span>Price Comparison</span>
-        </div>
-        <div class="hero-trust-item" role="listitem">
-          <svg class="hero-trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-          <span>Secure Redirects</span>
-        </div>
-        <div class="hero-trust-item" role="listitem">
-          <svg class="hero-trust-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-          <span>Verified Reviews</span>
-        </div>
-      </div>
-    </div>
+  <div class="hero-trust">
+    <div class="trust-item"><span class="trust-icon">✓</span> 100% Authentic Products</div>
+    <div class="trust-item"><span class="trust-icon">🔍</span> Price Comparison</div>
+    <div class="trust-item"><span class="trust-icon">🔒</span> Secure Redirects</div>
+    <div class="trust-item"><span class="trust-icon">⭐</span> Verified Reviews</div>
   </div>
 </section>
 
-<!-- =====================================================
-     CATEGORY QUICK ACCESS
-===================================================== -->
-<section class="section" aria-labelledby="categories-title">
+<!-- Categories Section -->
+<section class="section">
   <div class="container">
     <div class="section-header">
       <span class="section-tag">Shop by Category</span>
-      <h2 id="categories-title" class="section-title">Explore Top Categories</h2>
+      <h2 class="section-title">Explore Top Categories</h2>
       <p class="section-subtitle">Curated collections across all major categories with the best deals</p>
     </div>
 
-    <div class="category-grid" id="categoryGrid" role="list" aria-label="Product categories">
-      <!-- Categories rendered by JS -->
+    <div class="category-pills" id="categoryPills">
+      <!-- Rendered by JS -->
     </div>
 
-    <div style="text-align:center;margin-top:var(--space-8);">
-      <a href="brand.html" class="section-cta">View All Categories →</a>
+    <div class="category-grid" id="categoryGrid">
+      <!-- Rendered by JS -->
     </div>
   </div>
 </section>
 
-<!-- =====================================================
-     FLASH DEALS / TRENDING
-===================================================== -->
-<section class="section bg-gray-50" aria-labelledby="trending-title">
+<!-- Flash Deals Section -->
+<section class="section">
   <div class="container">
     <div class="section-header">
       <span class="section-tag">Limited Time</span>
-      <h2 id="trending-title" class="section-title">Flash Deals Ending Soon</h2>
+      <h2 class="section-title">Flash Deals Ending Soon</h2>
       <p class="section-subtitle">Handpicked deals with highest discounts - selling fast!</p>
     </div>
 
-    <div class="flex items-center justify-between gap-4 mb-6 flex-wrap">
-      <div class="deal-timer" id="dealTimer" role="timer" aria-live="polite" aria-label="Deal ends in">
-        <span>Ends in</span>
-        <div class="timer-unit"><span class="timer-value" id="timerHours">12</span><span>hrs</span></div>
-        <span class="timer-separator">:</span>
-        <div class="timer-unit"><span class="timer-value" id="timerMinutes">34</span><span>min</span></div>
-        <span class="timer-separator">:</span>
-        <div class="timer-unit"><span class="timer-value" id="timerSeconds">56</span><span>sec</span></div>
-      </div>
-      <a href="brand.html?sort=discount" class="section-cta">View All Deals →</a>
+    <div class="deal-timer" id="dealTimer">
+      <span>Ends in</span>
+      <div class="timer-unit"><span class="timer-value" id="timerHours">12</span><span>hrs</span></div>
+      <span class="timer-separator">:</span>
+      <div class="timer-unit"><span class="timer-value" id="timerMinutes">34</span><span>min</span></div>
+      <span class="timer-separator">:</span>
+      <div class="timer-unit"><span class="timer-value" id="timerSeconds">56</span><span>sec</span></div>
     </div>
 
-    <div class="product-grid" id="trendingGrid" role="list" aria-label="Trending products">
+    <div class="brands" id="trendingGrid">
       <!-- Products rendered by JS -->
     </div>
   </div>
 </section>
 
-<!-- =====================================================
-     BESTSELLERS / FEATURED
-===================================================== -->
-<section class="section" aria-labelledby="bestsellers-title">
+<!-- Bestsellers Section -->
+<section class="section">
   <div class="container">
     <div class="section-header">
       <span class="section-tag">Customer Favorites</span>
-      <h2 id="bestsellers-title" class="section-title">Bestsellers This Week</h2>
+      <h2 class="section-title">Bestsellers This Week</h2>
       <p class="section-subtitle">Most loved products with 4.5+ ratings and thousands of reviews</p>
     </div>
 
-    <div class="product-grid" id="bestsellersGrid" role="list" aria-label="Bestseller products">
+    <div class="brands" id="bestsellersGrid">
       <!-- Products rendered by JS -->
-    </div>
-
-    <div style="text-align:center;margin-top:var(--space-8);">
-      <a href="brand.html?sort=popular" class="section-cta">View All Bestsellers →</a>
     </div>
   </div>
 </section>
 
-<!-- =====================================================
-     BRAND STRIP
-===================================================== -->
-<section class="brand-strip" aria-labelledby="brands-title">
+<!-- Brand Strip -->
+<section class="section" style="background: #fff; border-top: 1px solid #f1f5f9; border-bottom: 1px solid #f1f5f9;">
   <div class="container">
-    <h2 id="brands-title" class="brand-strip-title">Trusted Brands & Marketplaces</h2>
-    <div class="brand-logos" id="brandLogos" role="list" aria-label="Partner brands">
+    <h2 class="section-title" style="text-align:center; margin-bottom:32px; font-size:20px; color:#64748b;">Trusted Brands & Marketplaces</h2>
+    <div class="brand-strip" id="brandLogos">
       <!-- Brand logos rendered by JS -->
     </div>
   </div>
 </section>
 
-<!-- =====================================================
-     NEWSLETTER
-===================================================== -->
-<section class="newsletter" aria-labelledby="newsletter-title">
-  <div class="container">
-    <h2 id="newsletter-title" class="newsletter-title">Never Miss a Deal</h2>
-    <p class="newsletter-subtitle">Join 50,000+ smart shoppers getting exclusive deals, price drop alerts & shopping tips</p>
-    <form class="newsletter-form" id="newsletterForm" novalidate>
-      <input type="email" class="newsletter-input" placeholder="Enter your email" aria-label="Email address" required>
-      <button type="submit" class="newsletter-btn">Subscribe</button>
-    </form>
-    <p style="font-size:var(--text-xs);color:rgba(255,255,255,0.5);margin-top:var(--space-3);">No spam. Unsubscribe anytime. <a href="#" style="color:var(--color-accent);text-decoration:underline;">Privacy Policy</a></p>
-  </div>
+<!-- Newsletter -->
+<section class="newsletter">
+  <h2>Never Miss a Deal</h2>
+  <p>Join 50,000+ smart shoppers getting exclusive deals, price drop alerts & shopping tips</p>
+  <form class="newsletter-form" id="newsletterForm">
+    <input type="email" class="newsletter-input" placeholder="Enter your email" required>
+    <button type="submit" class="newsletter-btn">Subscribe</button>
+  </form>
+  <p style="font-size:12px;color:rgba(255,255,255,0.5);margin-top:16px;">No spam. Unsubscribe anytime.</p>
 </section>
 
-</main>
-
-<!-- =====================================================
-     FOOTER
-===================================================== -->
-<footer class="footer" role="contentinfo">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="index.html" class="footer-logo">
-          <img src="logo.png" alt="" width="28" height="28" style="border-radius:var(--radius-md);"> Any-Shop
-        </a>
-        <p class="footer-desc">India's smartest price comparison platform. We help you find the best deals across 50+ brands and marketplaces so you never overpay.</p>
-        <div class="footer-social">
-          <a href="#" class="social-link" aria-label="Twitter"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 9.72h-3.308l-7.227-8.26-8.502 9.72h-3.308l8.502-9.72-7.227 8.26h3.308l7.227-8.26 8.502-9.72h-3.308l-7.227 8.26z"/></svg></a>
-          <a href="#" class="social-link" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
-          <a href="#" class="social-link" aria-label="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z"/><path d="M9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
-          <a href="#" class="social-link" aria-label="Telegram"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9.81 21.29c-.84-.53-1.13-1.37-.67-2.09l3.87-6.36 8.9-7.91c.85-.74.7-2.12-.29-2.85l-7.7-5.75c-1.2-.89-2.57-.83-3.52.13L.57 11.88c-1.17 1.16-.95 2.9.46 3.6l10.41 5.2c.98.49 2.23.22 2.76-.69z"/></svg></a>
-        </div>
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <a href="index.html" class="footer-logo"><img src="logo.png" alt=""> Any-Shop</a>
+      <p class="footer-desc">India's smartest price comparison platform. We help you find the best deals across 50+ brands and marketplaces so you never overpay.</p>
+      <div class="footer-social">
+        <a href="#" class="social-link"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 9.72h-3.308l-7.227-8.26-8.502 9.72h-3.308l8.502-9.72-7.227 8.26h3.308l7.227-8.26 8.502-9.72h-3.308l-7.227 8.26z"/></svg></a>
+        <a href="#" class="social-link"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+        <a href="#" class="social-link"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814z"/><path d="M9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+        <a href="#" class="social-link"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M9.81 21.29c-.84-.53-1.13-1.37-.67-2.09l3.87-6.36 8.9-7.91c.85-.74.7-2.12-.29-2.85l-7.7-5.75c-1.2-.89-2.57-.83-3.52.13L.57 11.88c-1.17 1.16-.95 2.9.46 3.6l10.41 5.2c.98.49 2.23.22 2.76-.69z"/></svg></a>
       </div>
-
-      <nav class="footer-nav" aria-label="Quick links">
-        <h3 class="footer-heading">Quick Links</h3>
-        <ul class="footer-links">
-          <li><a href="brand.html">All Products</a></li>
-          <li><a href="brand.html?category=electronics">Electronics</a></li>
-          <li><a href="brand.html?category=fashion">Fashion</a></li>
-          <li><a href="brand.html?category=beauty">Beauty</a></li>
-          <li><a href="brand.html?sort=discount">Today's Deals</a></li>
-          <li><a href="brand.html?sort=popular">Bestsellers</a></li>
-        </ul>
-      </nav>
-
-      <nav class="footer-nav" aria-label="Help & Support">
-        <h3 class="footer-heading">Help & Support</h3>
-        <ul class="footer-links">
-          <li><a href="#">How It Works</a></li>
-          <li><a href="#">Price Alerts</a></li>
-          <li><a href="#">Compare Products</a></li>
-          <li><a href="#">Cashback Guide</a></li>
-          <li><a href="#">Contact Us</a></li>
-          <li><a href="#">FAQs</a></li>
-        </ul>
-      </nav>
-
-      <nav class="footer-nav" aria-label="Legal">
-        <h3 class="footer-heading">Legal</h3>
-        <ul class="footer-links">
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Terms of Service</a></li>
-          <li><a href="#">Affiliate Disclosure</a></li>
-          <li><a href="#">Cookie Policy</a></li>
-          <li><a href="#">Grievance Officer</a></li>
-        </ul>
-      </nav>
     </div>
-
-    <div class="footer-bottom">
-      <p>&copy; 2025 Any-Shop. All rights reserved. Made with ❤️ for smart Indian shoppers.</p>
-      <p>We earn affiliate commissions from partner links. This doesn't affect your price.</p>
-    </div>
+    <nav class="footer-nav"><h3 class="footer-heading">Quick Links</h3><ul class="footer-links"><li><a href="brand.html">All Products</a></li><li><a href="brand.html?category=electronics">Electronics</a></li><li><a href="brand.html?category=fashion">Fashion</a></li><li><a href="brand.html?category=beauty">Beauty</a></li><li><a href="brand.html?sort=discount">Today's Deals</a></li><li><a href="brand.html?sort=popular">Bestsellers</a></li></ul></nav>
+    <nav class="footer-nav"><h3 class="footer-heading">Help & Support</h3><ul class="footer-links"><li><a href="#">How It Works</a></li><li><a href="#">Price Alerts</a></li><li><a href="#">Compare Products</a></li><li><a href="#">Cashback Guide</a></li><li><a href="#">Contact Us</a></li><li><a href="#">FAQs</a></li></ul></nav>
+    <nav class="footer-nav"><h3 class="footer-heading">Legal</h3><ul class="footer-links"><li><a href="#">Privacy Policy</a></li><li><a href="#">Terms of Service</a></li><li><a href="#">Affiliate Disclosure</a></li><li><a href="#">Cookie Policy</a></li></ul></nav>
+  </div>
+  <div class="footer-bottom">
+    <p>&copy; 2025 Any-Shop. All rights reserved. Made with ❤️ for smart Indian shoppers.</p>
+    <p>We earn affiliate commissions from partner links. This doesn't affect your price.</p>
   </div>
 </footer>
-
-<!-- Floating AI Assistant will be injected by ai-assistant.js -->
 
 <!-- Scripts -->
 <script src="js/utils.js"></script>
 <script src="js/ai-assistant.js"></script>
+<script src="js/original-magic.js"></script>
 <script>
 /* =====================================================
-   HOME PAGE JAVASCRIPT
+   HOME PAGE JAVASCRIPT - Original Style
 ===================================================== */
 
 // Category data
@@ -897,8 +418,8 @@ const CATEGORIES = [
   { id: 'footwear', name: 'Footwear', icon: '👟', count: '2,100+', color: '#ef4444' }
 ];
 
-// Brand data
-const BRANDS = [
+// Brand data for strip
+const BRAND_STRIP = [
   { id: 'flipkart', name: 'Flipkart', logo: 'flipkart.png', color: '#2874F0' },
   { id: 'amazon', name: 'Amazon', logo: 'amazon.png', color: '#FF9900' },
   { id: 'myntra', name: 'Myntra', logo: 'myntra.png', color: '#E91E63' },
@@ -911,256 +432,209 @@ const BRANDS = [
   { id: 'tanishq', name: 'Tanishq', logo: 'tanishq.png', color: '#C9A962' }
 ];
 
-// Deal timer - ends at midnight
+// Deal timer
 function initDealTimer() {
   const endOfDay = new Date();
   endOfDay.setHours(23, 59, 59, 999);
-
-  function updateTimer() {
-    const now = new Date();
-    const diff = endOfDay - now;
-
-    if (diff <= 0) {
-      document.getElementById('timerHours').textContent = '00';
-      document.getElementById('timerMinutes').textContent = '00';
-      document.getElementById('timerSeconds').textContent = '00';
-      return;
-    }
-
-    const hours = String(Math.floor(diff / (1000 * 60 * 60))).padStart(2, '0');
-    const minutes = String(Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60))).padStart(2, '0');
-    const seconds = String(Math.floor((diff % (1000 * 60)) / 1000)).padStart(2, '0');
-
-    document.getElementById('timerHours').textContent = hours;
-    document.getElementById('timerMinutes').textContent = minutes;
-    document.getElementById('timerSeconds').textContent = seconds;
+  function update() {
+    const diff = endOfDay - new Date();
+    if (diff <= 0) return;
+    document.getElementById('timerHours').textContent = String(Math.floor(diff / 3600000)).padStart(2, '0');
+    document.getElementById('timerMinutes').textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+    document.getElementById('timerSeconds').textContent = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
   }
-
-  updateTimer();
-  setInterval(updateTimer, 1000);
+  update(); setInterval(update, 1000);
 }
 
-// Render categories
-function renderCategories() {
-  const grid = document.getElementById('categoryGrid');
-  if (!grid) return;
+// Render category pills
+function renderCategoryPills() {
+  const el = document.getElementById('categoryPills');
+  if (!el) return;
+  el.innerHTML = CATEGORIES.map(c => `
+    <a href="brand.html?category=${c.id}" class="category-pill">${c.icon} ${c.name}</a>
+  `).join('');
+}
 
-  grid.innerHTML = CATEGORIES.map(cat => `
-    <a href="brand.html?category=${cat.id}" class="category-card" role="listitem" style="--cat-color: ${cat.color};">
-      <div class="category-icon" style="background: ${cat.color}20; color: ${cat.color};">${cat.icon}</div>
-      <span class="category-name">${cat.name}</span>
-      <span class="category-count">${cat.count} products</span>
+// Render category grid
+function renderCategoryGrid() {
+  const el = document.getElementById('categoryGrid');
+  if (!el) return;
+  el.innerHTML = CATEGORIES.map(c => `
+    <a href="brand.html?category=${c.id}" class="category-card">
+      <div class="category-image" style="background:${c.color}20; color:${c.color}; display:flex; align-items:center; justify-content:center; font-size:32px; width:100px; height:70px; margin:0 auto 16px; border-radius:12px;">${c.icon}</div>
+      <div class="category-name">${c.name}</div>
+      <div class="cta-btn">View Products</div>
     </a>
   `).join('');
 }
 
-// Render brand logos
-function renderBrands() {
-  const container = document.getElementById('brandLogos');
-  if (!container) return;
-
-  container.innerHTML = BRANDS.map(brand => `
-    <a href="brand.html?brand=${brand.id}" class="brand-logo" role="listitem" aria-label="${brand.name}" style="filter: grayscale(100%); opacity: 0.5; transition: all 0.3s;">
-      <img src="${brand.logo}" alt="${brand.name}" height="32" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-      <span style="display:none; font-weight:700; color:${brand.color}; font-size:14px;">${brand.name}</span>
+// Render brand strip
+function renderBrandStrip() {
+  const el = document.getElementById('brandLogos');
+  if (!el) return;
+  el.innerHTML = BRAND_STRIP.map(b => `
+    <a href="brand.html?brand=${b.id}" style="filter:grayscale(100%);opacity:0.5;transition:all 0.3s;" onmouseenter="this.style.filter='grayscale(0%)';this.style.opacity='1';this.style.transform='scale(1.05)'" onmouseleave="this.style.filter='grayscale(100%)';this.style.opacity='0.5';this.style.transform='scale(1)'">
+      <img src="${b.logo}" alt="${b.name}" height="32" onerror="this.style.display='none';this.nextElementSibling.style.display='block';" loading="lazy">
+      <span style="display:none;font-weight:700;color:${b.color};font-size:14px;">${b.name}</span>
     </a>
   `).join('');
+}
 
-  // Add hover effect via JS for better control
-  container.querySelectorAll('.brand-logo').forEach(el => {
-    el.addEventListener('mouseenter', () => {
-      el.style.filter = 'grayscale(0%)';
-      el.style.opacity = '1';
-      el.style.transform = 'scale(1.05)';
+// Render product card for home page
+function renderHomeProductCard(product, index) {
+  const discount = product.discount || Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100);
+  const badge = discount >= 50 ? 'HOT' : discount >= 30 ? `${discount}% OFF` : 'NEW';
+  const badgeClass = discount >= 50 ? 'style="background:#ef4444;"' : discount >= 30 ? 'style="background:#f59e0b;"' : 'style="background:#3b82f6;"';
+  
+  return `
+    <a href="product.html?id=${product.id}" class="brand-card" style="position:relative;">
+      <div style="position:absolute;top:16px;left:16px;z-index:10;">
+        <span class="cta-btn" ${badgeClass} style="font-size:10px;padding:6px 10px;animation:none;box-shadow:none;">${badge}</span>
+      </div>
+      <button class="wishlist-btn" data-product-id="${product.id}" style="position:absolute;top:16px;right:16px;width:32px;height:32px;border-radius:50%;background:#fff;border:1px solid #f1f5f9;display:flex;align-items:center;justify-content:center;color:#94a3b8;cursor:pointer;opacity:0;transform:translateX(10px);transition:all 0.3s;z-index:10;" aria-label="Add to wishlist">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+      </button>
+      <div class="product-image-wrapper"><img class="product-image" src="${product.images[0]}" alt="${product.title}" loading="lazy"></div>
+      <div class="product-brand">${product.brand.charAt(0).toUpperCase() + product.brand.slice(1)}</div>
+      <h3 class="product-title">${product.title}</h3>
+      <div class="product-rating">
+        <span class="rating-stars">${'★'.repeat(Math.floor(product.rating))}${'☆'.repeat(5-Math.ceil(product.rating))}</span>
+        <span class="rating-value">${product.rating}</span>
+        <span class="rating-count">(${product.reviewCount.toLocaleString()})</span>
+      </div>
+      <div class="product-price-row">
+        <span class="price-current">₹${product.price.toLocaleString()}</span>
+        ${product.originalPrice > product.price ? `<span class="price-original">₹${product.originalPrice.toLocaleString()}</span>` : ''}
+        ${discount > 0 ? `<span class="price-discount">${discount}% OFF</span>` : ''}
+      </div>
+      <button class="cta-btn" data-affiliate-link data-product-id="${product.id}" data-brand-id="${product.brand}" data-title="${product.title}" data-price="${product.price}" data-url="${product.affiliateLink}">View Deal</button>
+    </a>
+  `;
+}
+
+// Render grid
+async function renderGrid(containerId, products, limit = 8) {
+  const el = document.getElementById(containerId);
+  if (!el) return;
+  el.innerHTML = products.slice(0, limit).map((p, i) => renderHomeProductCard(p, i)).join('');
+  
+  // Bind affiliate clicks
+  el.querySelectorAll('[data-affiliate-link]').forEach(link => {
+    link.addEventListener('click', (e) => {
+      const { productId, brandId, title, price, url } = link.dataset;
+      AnyShop?.AffiliateTracker?.handleClick(e, productId, brandId, title, parseFloat(price), url);
     });
-    el.addEventListener('mouseleave', () => {
-      el.style.filter = 'grayscale(100%)';
-      el.style.opacity = '0.5';
-      el.style.transform = 'scale(1)';
+  });
+  
+  // Wishlist buttons
+  el.querySelectorAll('.wishlist-btn').forEach(btn => {
+    btn.addEventListener('click', async (e) => {
+      e.preventDefault(); e.stopPropagation();
+      const product = products.find(p => p.id === btn.dataset.productId);
+      if (product) {
+        const result = AnyShop?.Wishlist?.toggle(product);
+        btn.style.opacity = '1'; btn.style.transform = 'translateX(0)';
+        btn.innerHTML = result.added ? '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" style="color:#ef4444;"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>' : '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>';
+        AnyShop?.Toast?.show(result.added ? 'Added to wishlist ❤️' : 'Removed from wishlist', result.added ? 'success' : 'info');
+      }
+    });
+  });
+  
+  // Hover effect for wishlist
+  el.querySelectorAll('.brand-card').forEach(card => {
+    card.addEventListener('mouseenter', () => {
+      const btn = card.querySelector('.wishlist-btn');
+      if (btn) { btn.style.opacity = '1'; btn.style.transform = 'translateX(0)'; }
+    });
+    card.addEventListener('mouseleave', () => {
+      const btn = card.querySelector('.wishlist-btn');
+      if (btn) { btn.style.opacity = '0'; btn.style.transform = 'translateX(10px)'; }
     });
   });
 }
 
-// Render product cards
-function renderProductCard(product, index) {
-  const discount = product.discount || Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100);
-  const badgeClass = discount >= 50 ? 'badge-hot' : discount >= 30 ? 'badge-sale' : 'badge-new';
-  const badgeText = discount >= 50 ? 'HOT' : discount >= 30 ? `${discount}% OFF` : 'NEW';
-
-  // Psychology triggers
-  const psychItems = [];
-  if (product.psychology?.urgency) psychItems.push(`<div class="psych-item psych-urgency"><svg class="psych-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg><span class="psych-text">${product.psychology.urgency}</span></div>`);
-  if (product.psychology?.scarcity) psychItems.push(`<div class="psych-item psych-scarcity"><svg class="psych-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg><span class="psych-text">${product.psychology.scarcity}</span></div>`);
-  if (product.psychology?.socialProof) psychItems.push(`<div class="psych-item psych-social"><svg class="psych-icon" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg><span class="psych-text">${product.psychology.socialProof}</span></div>`);
-
-  const brandLogo = `<img src="${product.brand}.png" alt="${product.brand}" class="product-brand-icon" onerror="this.style.display='none'" loading="lazy">`;
-
-  return `
-    <article class="product-card" role="listitem" style="animation: fadeInUp 0.5s ease-out ${index * 0.05}s both;">
-      <div class="product-card-badge">
-        <span class="product-badge ${badgeClass}">${badgeText}</span>
-      </div>
-      <button class="product-card-wishlist" data-wishlist-toggle data-product-id="${product.id}" aria-label="Add to wishlist" aria-pressed="false">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
-      </button>
-      <a href="product.html?id=${product.id}" class="product-image-wrapper" aria-label="View ${product.title}">
-        <img class="product-image" src="${product.images[0]}" alt="${product.title}" loading="lazy" width="400" height="400">
-      </a>
-      <div class="product-card-body">
-        <div class="product-brand">${brandLogo}<span>${product.brand.charAt(0).toUpperCase() + product.brand.slice(1)}</span></div>
-        <h3 class="product-title">${product.title}</h3>
-        <div class="product-rating">
-          <div class="rating-stars" aria-label="Rating: ${product.rating} out of 5">
-            ${'★'.repeat(Math.floor(product.rating))}${'☆'.repeat(5 - Math.ceil(product.rating))}
-          </div>
-          <span class="rating-value">${product.rating}</span>
-          <span class="rating-count">(${AnyShop?.Format?.number(product.reviewCount) || product.reviewCount.toLocaleString()} reviews)</span>
-        </div>
-        <div class="product-price-row">
-          <span class="price-current">${AnyShop?.Format?.currency(product.price) || '₹' + product.price.toLocaleString()}</span>
-          ${product.originalPrice > product.price ? `<span class="price-original">${AnyShop?.Format?.currency(product.originalPrice) || '₹' + product.originalPrice.toLocaleString()}</span>` : ''}
-          ${discount > 0 ? `<span class="price-discount">${discount}% OFF</span>` : ''}
-        </div>
-        <button class="product-cta" data-affiliate-link
-          data-product-id="${product.id}"
-          data-brand-id="${product.brand}"
-          data-title="${product.title}"
-          data-price="${product.price}"
-          data-url="${product.affiliateLink}"
-        >
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-          View Deal
-        </button>
-      </div>
-      ${psychItems.length ? `<div class="product-psychology">${psychItems.join('')}</div>` : ''}
-    </article>
-  `;
-}
-
-// Render product grid
-async function renderProductGrid(containerId, products, limit = 8) {
-  const grid = document.getElementById(containerId);
-  if (!grid) return;
-
-  // Show skeletons first
-  grid.innerHTML = Array(limit).fill(0).map(() => `
-    <article class="skeleton-card" role="listitem">
-      <div class="skeleton-image"></div>
-      <div class="skeleton-body">
-        <div class="skeleton-line short"></div>
-        <div class="skeleton-line medium"></div>
-        <div class="skeleton-line medium"></div>
-        <div class="skeleton-line short" style="margin-top:var(--space-4);"></div>
-        <div class="skeleton-line short"></div>
-        <div class="skeleton-btn"></div>
-      </div>
-    </article>
-  `).join('');
-
-  try {
-    const displayProducts = products.slice(0, limit);
-    grid.innerHTML = displayProducts.map((p, i) => renderProductCard(p, i)).join('');
-
-    // Bind affiliate clicks
-    grid.querySelectorAll('[data-affiliate-link]').forEach(link => {
-      link.addEventListener('click', (e) => {
-        const { productId, brandId, title, price, url } = link.dataset;
-        AnyShop?.AffiliateTracker?.handleClick(e, productId, brandId, title, parseFloat(price), url);
-      });
-    });
-
-    // Bind wishlist toggles
-    grid.querySelectorAll('[data-wishlist-toggle]').forEach(btn => {
-      btn.addEventListener('click', async (e) => {
-        e.preventDefault();
-        e.stopPropagation();
-        const productId = btn.dataset.productId;
-        const product = await AnyShop?.ProductStore?.getProduct(productId);
-        if (product) {
-          const result = AnyShop?.Wishlist?.toggle(product);
-          btn.setAttribute('aria-pressed', result.added);
-          btn.classList.toggle('active', result.added);
-          AnyShop?.Toast?.show(result.added ? 'Added to wishlist ❤️' : 'Removed from wishlist', result.added ? 'success' : 'info');
-        }
-      });
-
-      // Check initial state
-      const productId = btn.dataset.productId;
-      if (AnyShop?.Wishlist?.isInWishlist(productId)) {
-        btn.setAttribute('aria-pressed', 'true');
-        btn.classList.add('active');
-      }
-    });
-
-  } catch (error) {
-    console.error('Error rendering products:', error);
-    grid.innerHTML = '<p class="text-center text-gray-500 py-8">Failed to load products. Please refresh.</p>';
-  }
-}
-
-// Initialize home page
-async function initHomePage() {
-  // Initialize utilities
+// Initialize
+async function init() {
   initDealTimer();
-  renderCategories();
-  renderBrands();
-
-  // Load products and render sections
+  renderCategoryPills();
+  renderCategoryGrid();
+  renderBrandStrip();
+  
   try {
-    // Wait for ProductStore to be ready
-    await new Promise(r => setTimeout(r, 100));
-
     const [trending, bestsellers] = await Promise.all([
       AnyShop.ProductStore.getProducts({ sort: 'discount', limit: 8 }),
       AnyShop.ProductStore.getProducts({ tags: ['Bestseller'], sort: 'popular', limit: 8 })
     ]);
-
-    renderProductGrid('trendingGrid', trending, 8);
-    renderProductGrid('bestsellersGrid', bestsellers, 8);
-  } catch (error) {
-    console.error('Failed to load products:', error);
-  }
-
-  // Newsletter form
-  const newsletterForm = document.getElementById('newsletterForm');
-  if (newsletterForm) {
-    newsletterForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const email = newsletterForm.querySelector('input[type="email"]').value;
-      // In real app, send to backend
-      AnyShop?.Toast?.success('Thanks for subscribing! 🎉 You\'ll get the best deals first.');
-      newsletterForm.reset();
+    await renderGrid('trendingGrid', trending, 8);
+    await renderGrid('bestsellersGrid', bestsellers, 8);
+  } catch (e) { console.error(e); }
+  
+  // Newsletter
+  document.getElementById('newsletterForm')?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    AnyShop?.Toast?.success('Thanks for subscribing! 🎉');
+    e.target.reset();
+  });
+  
+  // Original filter drawer logic (from your index.html)
+  const searchInput = document.getElementById("brandSearch");
+  const sortDropdown = document.getElementById("sortDropdown");
+  const categoryRadios = document.querySelectorAll('input[name="category"]');
+  const brandsGrid = document.getElementById("brandsGrid");
+  const noResult = document.getElementById("noResult");
+  let cards = Array.from(document.querySelectorAll(".brand-card"));
+  
+  const openFilterBtn = document.getElementById("openFilterBtn");
+  const closeFilterBtn = document.getElementById("closeFilterBtn");
+  const applyFilterBtn = document.getElementById("applyFilterBtn");
+  const filterOverlay = document.getElementById("filterOverlay");
+  const filterDrawer = document.getElementById("filterDrawer");
+  
+  function openDrawer() { filterOverlay.classList.add("active"); filterDrawer.classList.add("active"); }
+  function closeDrawer() { filterOverlay.classList.remove("active"); filterDrawer.classList.remove("active"); }
+  openFilterBtn?.addEventListener("click", openDrawer);
+  closeFilterBtn?.addEventListener("click", closeDrawer);
+  filterOverlay?.addEventListener("click", closeDrawer);
+  applyFilterBtn?.addEventListener("click", () => { updateGrid(); closeDrawer(); });
+  
+  function updateGrid() {
+    const searchTerm = searchInput?.value.toLowerCase().trim() || '';
+    const activeCategory = document.querySelector('input[name="category"]:checked')?.value || 'all';
+    const sortValue = sortDropdown?.value || 'default';
+    let visibleCount = 0;
+    
+    cards.forEach(card => {
+      const brandName = card.getAttribute('data-name')?.toLowerCase() || '';
+      const brandCategory = card.getAttribute('data-category') || '';
+      const matchesSearch = brandName.includes(searchTerm);
+      const matchesCategory = activeCategory === 'all' || brandCategory === activeCategory;
+      const shouldShow = matchesSearch && matchesCategory;
+      card.style.display = shouldShow ? 'flex' : 'none';
+      if (shouldShow) visibleCount++;
     });
-  }
-
-  // Mobile search redirect
-  const mobileSearchInput = document.getElementById('mobileSearchInput');
-  if (mobileSearchInput) {
-    mobileSearchInput.addEventListener('keypress', (e) => {
-      if (e.key === 'Enter' && mobileSearchInput.value.trim()) {
-        window.location.href = `brand.html?q=${encodeURIComponent(mobileSearchInput.value.trim())}`;
-      }
+    
+    if (noResult) noResult.style.display = visibleCount === 0 ? 'block' : 'none';
+    
+    // Sort
+    const visibleCards = Array.from(cards).filter(c => c.style.display !== 'none');
+    visibleCards.sort((a, b) => {
+      const nameA = a.getAttribute('data-name') || '';
+      const nameB = b.getAttribute('data-name') || '';
+      if (sortValue === 'asc') return nameA.localeCompare(nameB);
+      if (sortValue === 'desc') return nameB.localeCompare(nameA);
+      return 0;
     });
+    visibleCards.forEach(card => brandsGrid?.appendChild(card));
   }
-
-  // Hero search form enhancement
-  const heroSearchForm = document.getElementById('heroSearchForm');
-  if (heroSearchForm) {
-    heroSearchForm.addEventListener('submit', (e) => {
-      // Let it submit naturally to brand.html
-    });
-  }
+  
+  searchInput?.addEventListener("input", updateGrid);
+  sortDropdown?.addEventListener("change", updateGrid);
+  categoryRadios.forEach(r => r.addEventListener("change", updateGrid));
 }
 
-// Initialize when DOM ready
 if (document.readyState === 'loading') {
-  document.addEventListener('DOMContentLoaded', initHomePage);
-} else {
-  initHomePage();
-}
-
-// Expose for debugging
-window.HomePage = { renderCategories, renderBrands, renderProductGrid, CATEGORIES, BRANDS };
+  document.addEventListener('DOMContentLoaded', init);
+} else { init(); }
 </script>
 </body>
 </html>
